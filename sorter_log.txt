@@ -1,0 +1,171 @@
+[2026-01-03 18:12:25] --- Starting Sort for 42 files ---
+[2026-01-03 18:12:25] [DOCUMENTS] AI Customer Discovery _ 301.pdf -> Fallback
+[2026-01-03 18:12:25] [DOCUMENTS] Assignment 1 _ Art.pdf -> Fallback
+[2026-01-03 18:12:25] [IMAGES] Case Photo.jpg -> Fallback
+[2026-01-03 18:12:25] [CLASS] EBGN 321 HW Chap 10 Fall 2025 PDF.pdf -> EBGN321/Hw Chap 10 Fall 2025
+[2026-01-03 18:12:25] [CLASS] EBGN 321 HW Chap 10 Fall 2025.docx -> EBGN321/Hw Chap 10 Fall 2025
+[2026-01-03 18:12:25] [CLASS] EBGN 321 HW Chap 10 Fall 2025.xlsx -> EBGN321/Hw Chap 10 Fall 2025
+[2026-01-03 18:12:25] [CLASS] EBGN 321 Real Estate Homework Problem PDF.pdf -> EBGN321/Real Estate Homework Problem
+[2026-01-03 18:12:25] [CLASS] EBGN 321 Real Estate Homework Problem Submission.pdf -> EBGN321/Real Estate Homework Problem Submission
+[2026-01-03 18:12:25] [CLASS] Econ Homewok 5.pdf -> EBGN321/Homewok 5
+[2026-01-03 18:12:25] [CLASS] Econ Hw 2.pdf -> EBGN321/Hw 2
+[2026-01-03 18:12:25] [CLASS] Econ Hw 3 Template.pdf -> EBGN321/Hw 3
+[2026-01-03 18:12:25] [DOCUMENTS] Exam 1 Review.mcdx -> Fallback
+[2026-01-03 18:12:25] [CLASS] Extra Credit MEGN381 PDF.pdf -> MEGN381/Extra Credit
+[2026-01-03 18:12:25] [CLASS] Extra Credit MEGN381 WORD.docx -> MEGN381/Extra Credit
+[2026-01-03 18:12:25] [IMAGES] Greymatter Tour Photo.jpg -> Fallback
+[2026-01-03 18:12:25] [OTHER] Homework_2_5.slx -> Fallback
+[2026-01-03 18:12:25] [OTHER] Homework_2_5.slxc -> Fallback
+[2026-01-03 18:12:25] [OTHER] Homework_2_Plot.m -> Fallback
+[2026-01-03 18:12:25] [OTHER] Homework_4_2.slx -> Fallback
+[2026-01-03 18:12:25] [OTHER] Homework_4_5.m -> Fallback
+[2026-01-03 18:12:25] [IMAGES] Hw 2.5 Graphs.jpg -> Fallback
+[2026-01-03 18:12:25] [IMAGES] Hw 5.2 Graphs.jpg -> Fallback
+[2026-01-03 18:12:25] [OTHER] Hypertherm Toolset for Steel and Aluminum.tools -> Fallback
+[2026-01-03 18:12:25] [DOCUMENTS] Individual Design Research _ 301.pdf -> Fallback
+[2026-01-03 18:12:25] [CLASS] Indivitual Reflection 3 MEGN301.docx -> MEGN301/Indivitual Reflection 3
+[2026-01-03 18:12:25] [CLASS] Indivitual Reflection 3 MEGN301.pdf -> MEGN301/Indivitual Reflection 3
+[2026-01-03 18:12:25] [CLASS] Jordans Econ Homework.pdf -> EBGN321/Jordans Homework
+[2026-01-03 18:12:25] [CLASS] Jordans Econ Hw 2.pdf -> EBGN321/Hw 2
+[2026-01-03 18:12:25] [OTHER] LastQuizMatlab.m -> Fallback
+[2026-01-03 18:12:25] [DOCUMENTS] Line Studies.pdf -> Fallback
+[2026-01-03 18:12:25] [IMAGES] Line Study 1.jpg -> Fallback
+[2026-01-03 18:12:25] [IMAGES] Line Study 2.jpg -> Fallback
+[2026-01-03 18:12:25] [IMAGES] Line Study 3.jpg -> Fallback
+[2026-01-03 18:12:25] [IMAGES] Line Study 4.jpg -> Fallback
+[2026-01-03 18:12:25] [IMAGES] Line Study 5.jpg -> Fallback
+[2026-01-03 18:12:25] [DOCUMENTS] Mathematical Analysis.mcdx -> Fallback
+[2026-01-03 18:12:25] [OTHER] Mathlab.lnk -> Fallback
+[2026-01-03 18:12:25] [DOCUMENTS] Reflection PDF.pdf -> Fallback
+[2026-01-03 18:12:25] [DOCUMENTS] Reflection Word.docx -> Fallback
+[2026-01-03 18:12:25] [OTHER] SheetCam TNG setup V7.0.21.exe -> Fallback
+[2026-01-03 18:12:25] [DOCUMENTS] SheetMetal Practice 1.SLDPRT -> Fallback
+[2026-01-03 18:12:25] [DOCUMENTS] Team Contract 301.pdf -> Fallback
+[2026-01-03 18:25:02] --- Processing 42 files ---
+[2026-01-03 18:25:02] [DOCUMENTS] AI Customer Discovery _ 301.pdf -> Ai Customer Discovery 301
+[2026-01-03 18:25:02] [DOCUMENTS] Assignment 1 _ Art.pdf -> Assignment 1
+[2026-01-03 18:25:02] [IMAGES] Case Photo.jpg -> Case Photo
+[2026-01-03 18:25:02] [CLASS] EBGN 321 HW Chap 10 Fall 2025 PDF.pdf -> EBGN321/Hw Chap 10 Fall 2025
+[2026-01-03 18:25:02] [CLASS] EBGN 321 HW Chap 10 Fall 2025.docx -> EBGN321/Hw Chap 10 Fall 2025
+[2026-01-03 18:25:02] [CLASS] EBGN 321 HW Chap 10 Fall 2025.xlsx -> EBGN321/Hw Chap 10 Fall 2025
+[2026-01-03 18:25:02] [CLASS] EBGN 321 Real Estate Homework Problem PDF.pdf -> EBGN321/Real Estate Homework Problem
+[2026-01-03 18:25:02] [CLASS] EBGN 321 Real Estate Homework Problem Submission.pdf -> EBGN321/Real Estate Homework Problem Submission
+[2026-01-03 18:25:02] [CLASS] Econ Homewok 5.pdf -> EBGN321/Homewok 5
+[2026-01-03 18:25:02] [CLASS] Econ Hw 2.pdf -> EBGN321/Hw 2
+[2026-01-03 18:25:02] [CLASS] Econ Hw 3 Template.pdf -> EBGN321/Hw 3
+[2026-01-03 18:25:02] [DOCUMENTS] Exam 1 Review.mcdx -> Exam 1
+[2026-01-03 18:25:02] [CLASS] Extra Credit MEGN381 PDF.pdf -> MEGN381/Extra Credit
+[2026-01-03 18:25:02] [CLASS] Extra Credit MEGN381 WORD.docx -> MEGN381/Extra Credit
+[2026-01-03 18:25:02] [IMAGES] Greymatter Tour Photo.jpg -> Greymatter Tour Photo
+[2026-01-03 18:25:02] [OTHER] Homework_2_5.slx -> Homework 2 5
+[2026-01-03 18:25:02] [OTHER] Homework_2_5.slxc -> Homework 2 5
+[2026-01-03 18:25:02] [OTHER] Homework_2_Plot.m -> Homework 2 Plot
+[2026-01-03 18:25:02] [OTHER] Homework_4_2.slx -> Homework 4 2
+[2026-01-03 18:25:02] [OTHER] Homework_4_5.m -> Homework 4 5
+[2026-01-03 18:25:02] [IMAGES] Hw 2.5 Graphs.jpg -> Hw 2.5
+[2026-01-03 18:25:02] [IMAGES] Hw 5.2 Graphs.jpg -> Hw 5.2
+[2026-01-03 18:25:02] [OTHER] Hypertherm Toolset for Steel and Aluminum.tools -> Hypertherm Toolset For Steel And Aluminum
+[2026-01-03 18:25:02] [DOCUMENTS] Individual Design Research _ 301.pdf -> Individual Design Research 301
+[2026-01-03 18:25:02] [CLASS] Indivitual Reflection 3 MEGN301.docx -> MEGN301/Indivitual Reflection 3
+[2026-01-03 18:25:02] [CLASS] Indivitual Reflection 3 MEGN301.pdf -> MEGN301/Indivitual Reflection 3
+[2026-01-03 18:25:02] [CLASS] Jordans Econ Homework.pdf -> EBGN321/Jordans Homework
+[2026-01-03 18:25:02] [CLASS] Jordans Econ Hw 2.pdf -> EBGN321/Hw 2
+[2026-01-03 18:25:02] [OTHER] LastQuizMatlab.m -> Lastquizmatlab
+[2026-01-03 18:25:02] [DOCUMENTS] Line Studies.pdf -> Line Studies
+[2026-01-03 18:25:02] [IMAGES] Line Study 1.jpg -> Line Study 1
+[2026-01-03 18:25:02] [IMAGES] Line Study 2.jpg -> Line Study 2
+[2026-01-03 18:25:02] [IMAGES] Line Study 3.jpg -> Line Study 3
+[2026-01-03 18:25:02] [IMAGES] Line Study 4.jpg -> Line Study 4
+[2026-01-03 18:25:02] [IMAGES] Line Study 5.jpg -> Line Study 5
+[2026-01-03 18:25:02] [DOCUMENTS] Mathematical Analysis.mcdx -> Mathematical Analysis
+[2026-01-03 18:25:02] [OTHER] Mathlab.lnk -> Mathlab
+[2026-01-03 18:25:02] [DOCUMENTS] Reflection PDF.pdf -> Reflection
+[2026-01-03 18:25:02] [DOCUMENTS] Reflection Word.docx -> Reflection
+[2026-01-03 18:25:02] [OTHER] SheetCam TNG setup V7.0.21.exe -> Sheetcam Tng Setup V7.0.21
+[2026-01-03 18:25:02] [DOCUMENTS] SheetMetal Practice 1.SLDPRT -> Sheetmetal Practice 1
+[2026-01-03 18:25:02] [DOCUMENTS] Team Contract 301.pdf -> Team Contract 301
+[2026-01-03 18:26:05] --- Processing 42 files ---
+[2026-01-03 18:26:05] [CLASS] AI Customer Discovery _ 301.pdf -> MEGN301/Ai Customer Discovery
+[2026-01-03 18:26:05] [DOCUMENTS] Assignment 1 _ Art.pdf -> Assignment 1
+[2026-01-03 18:26:05] [IMAGES] Case Photo.jpg -> Case Photo
+[2026-01-03 18:26:05] [CLASS] EBGN 321 HW Chap 10 Fall 2025 PDF.pdf -> EBGN321/Hw Chap 10 Fall 2025
+[2026-01-03 18:26:05] [CLASS] EBGN 321 HW Chap 10 Fall 2025.docx -> EBGN321/Hw Chap 10 Fall 2025
+[2026-01-03 18:26:05] [CLASS] EBGN 321 HW Chap 10 Fall 2025.xlsx -> EBGN321/Hw Chap 10 Fall 2025
+[2026-01-03 18:26:05] [CLASS] EBGN 321 Real Estate Homework Problem PDF.pdf -> EBGN321/Real Estate Homework Problem
+[2026-01-03 18:26:05] [CLASS] EBGN 321 Real Estate Homework Problem Submission.pdf -> EBGN321/Real Estate Homework Problem Submission
+[2026-01-03 18:26:05] [CLASS] Econ Homewok 5.pdf -> EBGN321/Homewok 5
+[2026-01-03 18:26:05] [CLASS] Econ Hw 2.pdf -> EBGN321/Hw 2
+[2026-01-03 18:26:05] [CLASS] Econ Hw 3 Template.pdf -> EBGN321/Hw 3
+[2026-01-03 18:26:05] [DOCUMENTS] Exam 1 Review.mcdx -> Exam 1
+[2026-01-03 18:26:05] [CLASS] Extra Credit MEGN381 PDF.pdf -> MEGN381/Extra Credit
+[2026-01-03 18:26:05] [CLASS] Extra Credit MEGN381 WORD.docx -> MEGN381/Extra Credit
+[2026-01-03 18:26:05] [IMAGES] Greymatter Tour Photo.jpg -> Greymatter Tour Photo
+[2026-01-03 18:26:05] [OTHER] Homework_2_5.slx -> Homework 2 5
+[2026-01-03 18:26:05] [OTHER] Homework_2_5.slxc -> Homework 2 5
+[2026-01-03 18:26:05] [OTHER] Homework_2_Plot.m -> Homework 2 Plot
+[2026-01-03 18:26:05] [OTHER] Homework_4_2.slx -> Homework 4 2
+[2026-01-03 18:26:05] [OTHER] Homework_4_5.m -> Homework 4 5
+[2026-01-03 18:26:05] [IMAGES] Hw 2.5 Graphs.jpg -> Hw 2.5
+[2026-01-03 18:26:05] [IMAGES] Hw 5.2 Graphs.jpg -> Hw 5.2
+[2026-01-03 18:26:05] [OTHER] Hypertherm Toolset for Steel and Aluminum.tools -> Hypertherm Toolset For Steel And Aluminum
+[2026-01-03 18:26:05] [CLASS] Individual Design Research _ 301.pdf -> MEGN301/Individual Design Research
+[2026-01-03 18:26:05] [CLASS] Indivitual Reflection 3 MEGN301.docx -> MEGN301/Indivitual Reflection 3
+[2026-01-03 18:26:05] [CLASS] Indivitual Reflection 3 MEGN301.pdf -> MEGN301/Indivitual Reflection 3
+[2026-01-03 18:26:05] [CLASS] Jordans Econ Homework.pdf -> EBGN321/Jordans Homework
+[2026-01-03 18:26:05] [CLASS] Jordans Econ Hw 2.pdf -> EBGN321/Hw 2
+[2026-01-03 18:26:05] [OTHER] LastQuizMatlab.m -> Lastquizmatlab
+[2026-01-03 18:26:05] [DOCUMENTS] Line Studies.pdf -> Line Studies
+[2026-01-03 18:26:05] [IMAGES] Line Study 1.jpg -> Line Study 1
+[2026-01-03 18:26:05] [IMAGES] Line Study 2.jpg -> Line Study 2
+[2026-01-03 18:26:05] [IMAGES] Line Study 3.jpg -> Line Study 3
+[2026-01-03 18:26:05] [IMAGES] Line Study 4.jpg -> Line Study 4
+[2026-01-03 18:26:05] [IMAGES] Line Study 5.jpg -> Line Study 5
+[2026-01-03 18:26:05] [DOCUMENTS] Mathematical Analysis.mcdx -> Mathematical Analysis
+[2026-01-03 18:26:05] [OTHER] Mathlab.lnk -> Mathlab
+[2026-01-03 18:26:05] [DOCUMENTS] Reflection PDF.pdf -> Reflection
+[2026-01-03 18:26:05] [DOCUMENTS] Reflection Word.docx -> Reflection
+[2026-01-03 18:26:05] [OTHER] SheetCam TNG setup V7.0.21.exe -> Sheetcam Tng Setup V7.0.21
+[2026-01-03 18:26:05] [DOCUMENTS] SheetMetal Practice 1.SLDPRT -> Sheetmetal Practice 1
+[2026-01-03 18:26:05] [CLASS] Team Contract 301.pdf -> MEGN301/Team Contract
+[2026-01-03 18:38:52] [CLASS] AI Customer Discovery _ 301.pdf -> MEGN301/Ai Customer Discovery
+[2026-01-03 18:38:52] [DOCUMENTS] Assignment 1 _ Art.pdf -> Assignment 1
+[2026-01-03 18:38:52] [IMAGES] Case Photo.jpg -> Case Photo
+[2026-01-03 18:38:52] [CLASS] EBGN 321 HW Chap 10 Fall 2025 PDF.pdf -> EBGN321/Hw Chap 10 Fall
+[2026-01-03 18:38:52] [CLASS] EBGN 321 HW Chap 10 Fall 2025.docx -> EBGN321/Hw Chap 10 Fall
+[2026-01-03 18:38:52] [CLASS] EBGN 321 HW Chap 10 Fall 2025.xlsx -> EBGN321/Hw Chap 10 Fall
+[2026-01-03 18:38:52] [CLASS] EBGN 321 Real Estate Homework Problem PDF.pdf -> EBGN321/Real Estate Homework Problem
+[2026-01-03 18:38:52] [CLASS] EBGN 321 Real Estate Homework Problem Submission.pdf -> EBGN321/Real Estate Homework Problem Submission
+[2026-01-03 18:38:52] [CLASS] Econ Homewok 5.pdf -> EBGN321/Homewok
+[2026-01-03 18:38:52] [CLASS] Econ Hw 2.pdf -> EBGN321/Hw 2
+[2026-01-03 18:38:52] [CLASS] Econ Hw 3 Template.pdf -> EBGN321/Hw 3
+[2026-01-03 18:38:52] [DOCUMENTS] Exam 1 Review.mcdx -> Exam 1
+[2026-01-03 18:38:52] [CLASS] Extra Credit MEGN381 PDF.pdf -> MEGN381/Extra Credit
+[2026-01-03 18:38:52] [CLASS] Extra Credit MEGN381 WORD.docx -> MEGN381/Extra Credit
+[2026-01-03 18:38:52] [IMAGES] Greymatter Tour Photo.jpg -> Greymatter Tour Photo
+[2026-01-03 18:38:52] [OTHER] Homework_2_5.slx -> Homework
+[2026-01-03 18:38:52] [OTHER] Homework_2_5.slxc -> Homework
+[2026-01-03 18:38:52] [OTHER] Homework_2_Plot.m -> Homework_2_Plot
+[2026-01-03 18:38:52] [OTHER] Homework_4_2.slx -> Homework
+[2026-01-03 18:38:52] [OTHER] Homework_4_5.m -> Homework
+[2026-01-03 18:38:52] [IMAGES] Hw 2.5 Graphs.jpg -> Hw 2.5
+[2026-01-03 18:38:52] [IMAGES] Hw 5.2 Graphs.jpg -> Hw 5.2
+[2026-01-03 18:38:52] [OTHER] Hypertherm Toolset for Steel and Aluminum.tools -> Hypertherm Toolset For Steel And Aluminum
+[2026-01-03 18:38:52] [CLASS] Individual Design Research _ 301.pdf -> MEGN301/Individual Design Research
+[2026-01-03 18:38:52] [CLASS] Indivitual Reflection 3 MEGN301.docx -> MEGN301/Indivitual Reflection
+[2026-01-03 18:38:52] [CLASS] Indivitual Reflection 3 MEGN301.pdf -> MEGN301/Indivitual Reflection
+[2026-01-03 18:38:52] [CLASS] Jordans Econ Homework.pdf -> EBGN321/Jordans  Homework
+[2026-01-03 18:38:52] [CLASS] Jordans Econ Hw 2.pdf -> EBGN321/Hw 2
+[2026-01-03 18:38:52] [OTHER] LastQuizMatlab.m -> Lastquizmatlab
+[2026-01-03 18:38:52] [DOCUMENTS] Line Studies.pdf -> Line Studies
+[2026-01-03 18:38:52] [IMAGES] Line Study 1.jpg -> Line Study
+[2026-01-03 18:38:52] [IMAGES] Line Study 2.jpg -> Line Study
+[2026-01-03 18:38:52] [IMAGES] Line Study 3.jpg -> Line Study
+[2026-01-03 18:38:52] [IMAGES] Line Study 4.jpg -> Line Study
+[2026-01-03 18:38:52] [IMAGES] Line Study 5.jpg -> Line Study
+[2026-01-03 18:38:52] [DOCUMENTS] Mathematical Analysis.mcdx -> Mathematical Analysis
+[2026-01-03 18:38:52] [OTHER] Mathlab.lnk -> Mathlab
+[2026-01-03 18:38:52] [DOCUMENTS] Reflection PDF.pdf -> Reflection
+[2026-01-03 18:38:52] [DOCUMENTS] Reflection Word.docx -> Reflection
+[2026-01-03 18:38:52] [OTHER] SheetCam TNG setup V7.0.21.exe -> Sheetcam Tng Setup V7.0.
+[2026-01-03 18:38:52] [DOCUMENTS] SheetMetal Practice 1.SLDPRT -> Sheetmetal Practice
+[2026-01-03 18:38:52] [CLASS] Team Contract 301.pdf -> MEGN301/Team Contract
